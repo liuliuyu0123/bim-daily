@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "title": "Incheon International Airport Corporation Introduces 'Airport Facility Smart Management System' - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RN1NHdVhwS0ViWlVaalpKenVGWVNINUhsYTREYWdBRmFDdlRBekt5U0VvdXY3ZDZpZkdZSU5YdTV6eF91c09JdXl1dWxSemZSektCYW1iNFJRRUl0c3hxdHFxNGZmYkJFdkx5VXRydE1lbnRUbUE?oc=5",
+      "date": "2026-12-03",
+      "source": "아시아경제",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "国际",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "Incheon Airport Starts Digital Facility Management, Targets Digital Twins by 2035 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oSVE5dGFuN1ZjRjh1Rld1bTlELTFKZHd5V2J2YlhiVmE1d2t0QXNxMkNtNEFXOWI1TzlEMUVadDhEUWg1R1RURzJhcVBvQTZyaUFkYTVMbV8?oc=5",
+      "date": "2026-12-03",
+      "source": "파이낸셜뉴스",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "国际",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "9部门重磅发文：“人工智能+城市治理”来了 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02NzNOdUYzNWFUamczRUlnSjZxVlUyWnlPOGs1Q2otYlFsc0wxY0dJaC1rZEZDekpNV1dlaDN5OWlFNVI4YldsTGpEZnlWaU5LZ2ZJcVNuRmJLSm5MWlF6SA?oc=5",
+      "date": "2026-12-02",
+      "source": "ThePaper.cn",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "九部门联合发文实施“人工智能+城市治理”行动 打造“城市治理智能体” 推动AI赋能“好房子”建设 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nQWN0YXE2azZmU2xyRzlERVJiUGtkLWpQRGdoMVZWZjg4eFdPck5NSEN3ZHBvR0tlVHhacUtyb3FETUMtR01EVFg5QzZJOWpjYVBBQVpZVFRkSG45UGpLWWhn?oc=5",
+      "date": "2026-12-02",
+      "source": "证券之星",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "从昇腾到鸿蒙：广联达手握工业 “图芯”，踩中华为生态下一轮主线 - 财富号",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nSGxGb2xfSnp5aW9KLXBnQW1PUHZxX3FWTzJESmt3WUhvMnh0ODlKdmVQdXBRZVliOF9GNW56cWlhS1didUdMTUxEcWNBeUtvem1FTHFOc1FXMVUxUEJ2UXB0WC1Ud2U2R1lr?oc=5",
+      "date": "2026-12-02",
+      "source": "财富号",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
       "title": "九部门部署人工智能+城市治理，2030年打造自主可控智能体 - Dosya Haber",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oQndaMXE2bkptVnVjVnZUYUdwUzU4QjlRMWs2TFJubldNYUhUb1YzQl9SQ0p1R2ZxRXY3b3o2c2ZlS3Z4Z1FwVVQtUnp6U0U3TmVjNnItSllkZWUwQkxvclVDOHdScXM?oc=5",
       "date": "2026-12-02",
@@ -23,10 +78,21 @@
       "research": false
     },
     {
-      "title": "山东城市建设职业学院赴吉尔吉斯斯坦开展培训与合作交流 - 中国网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nZUwzcUNLWmNYNlJJY05qYnZXVndQeXJLREdjNWdoNjQtYndNaFQ5aGVpUnNHS0hOa0RRVHJpZVBRZWZ5Zy1DWUpRcmdzZzU2NE95VmktWWg3dFhZV0Q2Z21aQU5DOXdn?oc=5",
+      "title": "EnterCity: Observation-Grounded Generation of Enterable Cities with Shared BIM Interfaces",
+      "url": "https://arxiv.org/abs/2612.02984v1",
+      "date": "2026-12-02",
+      "source": "arXiv · 预印本，同行评审状态未核验",
+      "summary": "预印本 · 原文摘要（未自动翻译）：\nExisting 3D city generators typically produce sealed shells, while indoor methods generate isolated rooms or rely on scene switching. Consequently, these methods struggle to support continuous navigation and physical simulation across indoor-outdoor boundaries. We present EnterCity, the first framework to generate physically enterable multi-floor cities from sparse aerial views. Its core is a shared programmatic Building Information Modeling (BIM) shell, whose watertight parts and real through-cut openings define facade geometry and material boundaries outwardly and constrain interiors inwardly. To prevent part interpenetration and uncut openings, host-constrained shell synthesis (HostBIM) introduces a domain-specific language (DSL) through which a VLM writes structured architectural shape programs in host-surface coordinates, compiled with exact Boolean operations and feedback checks. To suppress baked shadows and physically inconsistent material predictions, structure-preserving decoupled appearance (PartTex) synthesizes base color, reflectance, and window detail at their respective sharing granularities while preserving shell geometry. Finally, interiors grow from the outside in, aligning lobbies with verified entrances, placing slabs between window rows, and connecting floors through shared stairs. Across synthetic CS-Aerial and real-world UrbanScene3D (723 buildings), EnterCity leads all city-level visual metrics against six urban generation methods. The indoor-outdoor consistency pass rate reaches 95.0% versus 0%-3% for unaligned or stitched baselines. Direct simulator import enables closed-loop cross-boundary VLA navigation, wireless propagation, and daylight simulation. Code and geometrically validated, textured BIM assets will be publicly released.",
+      "region": "科研",
+      "tag": "科研资讯",
+      "live": true,
+      "research": true
+    },
+    {
+      "title": "顺化让故都遗产迈入数字时代 - Thông tấn xã Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1dUemJXUTVQUVlROHFNeW53d1RWWEZVTkhWdVltX0hmOWt3Z0NUNjR4NzZmRnI0VUdNNEIwMVMzR0t3YmV1NWFuTnFwNDVYeU10NWVFdHpMQU9Ma05IY2NKU0RIMUFZYU5pdE9VTlctbDdpOWt1QzJ2UzVmalFIc3FRTi02ZTJpVHB2azJGdjduT0V5OXExWUtoMFdYTXJuZmYyVk94OEw2VEZ1YmJRanBOMHZlZGdSRjktZUZ1WjRncnZtY1NXUTM3ZkdzalBBbnBTeUFWS1I2dUg1eVJJRHRUUFNGd0I3dFBZekZpYTJmZDl6WWR2eEg2b0tvRVF0c25N?oc=5",
       "date": "2026-12-01",
-      "source": "中国网",
+      "source": "Thông tấn xã Việt Nam",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
       "tag": "项目应用",
@@ -45,10 +111,21 @@
       "research": false
     },
     {
-      "title": "顺化让故都遗产迈入数字时代 - Thông tấn xã Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1dUemJXUTVQUVlROHFNeW53d1RWWEZVTkhWdVltX0hmOWt3Z0NUNjR4NzZmRnI0VUdNNEIwMVMzR0t3YmV1NWFuTnFwNDVYeU10NWVFdHpMQU9Ma05IY2NKU0RIMUFZYU5pdE9VTlctbDdpOWt1QzJ2UzVmalFIc3FRTi02ZTJpVHB2azJGdjduT0V5OXExWUtoMFdYTXJuZmYyVk94OEw2VEZ1YmJRanBOMHZlZGdSRjktZUZ1WjRncnZtY1NXUTM3ZkdzalBBbnBTeUFWS1I2dUg1eVJJRHRUUFNGd0I3dFBZekZpYTJmZDl6WWR2eEg2b0tvRVF0c25N?oc=5",
+      "title": "Cerdic uses existing CCTV to bring AI to industrial sites - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamptLWFUR2IzSUpTekNmT3M2YzdIenNuOW5xTlAtYW8xenN6XzVMaXFQSjljVzdHMmxySjNHb2tjVE1kcTBseXVBODE5c0NQWEwzLTY1R1Y3VGFvdU5WWmIzUXI2Yl92cWpOdDFmbnZTSzhrLTBoLS1DNGJpdGlnRFp30gGWAUFVX3lxTE45cDJJUlpsZVJkeGNoNHBuTWRjTWFQMjl1eThCaUhyRTYyOGlVMzdxV3BHRHg1MllSSkZDOWdkMy1HeTF1WHhjZEZTdnA5d3pJQTNmbXlVOXVPN3Z3Y0lrVVdmMlFHeGFMQmpIbmZ3ZTF2N19jOFp6TklsZ1J4ZTJvbFFKOEI4Z003YUYwUVhRVndSQ3JzQQ?oc=5",
       "date": "2026-12-01",
-      "source": "Thông tấn xã Việt Nam",
+      "source": "Chosunbiz",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "国际",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "山东城市建设职业学院赴吉尔吉斯斯坦开展培训与合作交流 - 中国网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nZUwzcUNLWmNYNlJJY05qYnZXVndQeXJLREdjNWdoNjQtYndNaFQ5aGVpUnNHS0hOa0RRVHJpZVBRZWZ5Zy1DWUpRcmdzZzU2NE95VmktWWg3dFhZV0Q2Z21aQU5DOXdn?oc=5",
+      "date": "2026-12-01",
+      "source": "中国网",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
       "tag": "项目应用",
@@ -62,17 +139,6 @@
       "source": "Vietnam.vn",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
-    },
-    {
-      "title": "Cerdic uses existing CCTV to bring AI to industrial sites - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamptLWFUR2IzSUpTekNmT3M2YzdIenNuOW5xTlAtYW8xenN6XzVMaXFQSjljVzdHMmxySjNHb2tjVE1kcTBseXVBODE5c0NQWEwzLTY1R1Y3VGFvdU5WWmIzUXI2Yl92cWpOdDFmbnZTSzhrLTBoLS1DNGJpdGlnRFp30gGWAUFVX3lxTE45cDJJUlpsZVJkeGNoNHBuTWRjTWFQMjl1eThCaUhyRTYyOGlVMzdxV3BHRHg1MllSSkZDOWdkMy1HeTF1WHhjZEZTdnA5d3pJQTNmbXlVOXVPN3Z3Y0lrVVdmMlFHeGFMQmpIbmZ3ZTF2N19jOFp6TklsZ1J4ZTJvbFFKOEI4Z003YUYwUVhRVndSQ3JzQQ?oc=5",
-      "date": "2026-12-01",
-      "source": "Chosunbiz",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "国际",
       "tag": "项目应用",
       "live": true,
       "research": false
@@ -133,10 +199,10 @@
       "research": false
     },
     {
-      "title": "超越3D——矿业和矿产项目的建筑信息模型 - Mining Review Africa",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMXplSVZnc0o1QzF1OE5mQkE2N1hpZzZkRlE5cHYwdDBJSW9ObFJzaHc2YUdtcG9uLXFDazljeTlldGJ3N0lUSWloTWJxMHBGZENlUTl3VThuWlRwSWJPVktIaTdmREg2SFM5dHB1bWVVRWN1U3JBbV9RYmRqemt5OHBNMEJmdkQwampaeUdqc2JpWmlxWThUMGRSUEEyR1pYYUROOTBjdFMyY2Y4QTA0V0tOd2pPbndudzRPU19oaTNaOU40dWZOc3R2VE_SAdQBQVVfeXFMTy1PR2NVZmxFY3I4UG10ZGxLNGdZZW9BR0NreXA1dkk5YndHSzhRc0phQmJNMEhYYkU2RjZBdEpOMFh5cWZEUC0zaFhRcTZPQWZMNk1kc2V4WVNEaHZucmtUQU9YdU41ZDlXN21GT21obHZPMDdGQWVqU1BXVFhaclR5SEtnbDJ3cFhXNFdCN0JDc0hsZXNVWmV2NWkxd25mOHB5cjlST0VFejRRbGRIVDZ5VWpidW41LXJmMlBWU1J0dWlZMWlxVEg5ZmxGWFlUa1k0bXE?oc=5",
+      "title": "伊拉克医疗设施中BIM运营与维护问卷的效度与因子结构：共同作答倾向及待验证的四支柱实施框架 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOckc0NWVaSGcxM3BaRC1jV2UyN1ZNYklXdU9VY1k1Tk1RR3lmVGx4OC1PMTVpVDlGdElSMWhBMDc4Y2Q0VTQ2NTRaNmNsTjc3M3hpSnJIMVRjUW5QX2hka0o3VGZiZDR3V3pXZHBn?oc=5",
       "date": "2026-11-28",
-      "source": "Mining Review Africa",
+      "source": "生物通",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
       "tag": "项目应用",
@@ -144,10 +210,10 @@
       "research": false
     },
     {
-      "title": "伊拉克医疗设施中BIM运营与维护问卷的效度与因子结构：共同作答倾向及待验证的四支柱实施框架 - 生物通",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOckc0NWVaSGcxM3BaRC1jV2UyN1ZNYklXdU9VY1k1Tk1RR3lmVGx4OC1PMTVpVDlGdElSMWhBMDc4Y2Q0VTQ2NTRaNmNsTjc3M3hpSnJIMVRjUW5QX2hka0o3VGZiZDR3V3pXZHBn?oc=5",
+      "title": "超越3D——矿业和矿产项目的建筑信息模型 - Mining Review Africa",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMXplSVZnc0o1QzF1OE5mQkE2N1hpZzZkRlE5cHYwdDBJSW9ObFJzaHc2YUdtcG9uLXFDazljeTlldGJ3N0lUSWloTWJxMHBGZENlUTl3VThuWlRwSWJPVktIaTdmREg2SFM5dHB1bWVVRWN1U3JBbV9RYmRqemt5OHBNMEJmdkQwampaeUdqc2JpWmlxWThUMGRSUEEyR1pYYUROOTBjdFMyY2Y4QTA0V0tOd2pPbndudzRPU19oaTNaOU40dWZOc3R2VE_SAdQBQVVfeXFMTy1PR2NVZmxFY3I4UG10ZGxLNGdZZW9BR0NreXA1dkk5YndHSzhRc0phQmJNMEhYYkU2RjZBdEpOMFh5cWZEUC0zaFhRcTZPQWZMNk1kc2V4WVNEaHZucmtUQU9YdU41ZDlXN21GT21obHZPMDdGQWVqU1BXVFhaclR5SEtnbDJ3cFhXNFdCN0JDc0hsZXNVWmV2NWkxd25mOHB5cjlST0VFejRRbGRIVDZ5VWpidW41LXJmMlBWU1J0dWlZMWlxVEg5ZmxGWFlUa1k0bXE?oc=5",
       "date": "2026-11-28",
-      "source": "生物通",
+      "source": "Mining Review Africa",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
       "tag": "项目应用",
@@ -2679,94 +2745,28 @@
       "tag": "科研资讯",
       "live": true,
       "research": true
-    },
-    {
-      "title": "Ishigaki-IDS: An Open-Weight Verifier-Aware Model for Information Delivery Specification Drafting in Building Information Modeling",
-      "url": "https://arxiv.org/abs/2606.08545v1",
-      "date": "2026-06-07",
-      "source": "arXiv · 预印本，同行评审状态未核验",
-      "summary": "预印本 · 原文摘要（未自动翻译）：\nBuilding Information Modeling (BIM) projects require information requirements to be described as machine-checkable Information Delivery Specification (IDS) files in order to verify whether building models contain the required attributes. However, IDS authoring remains a practical bottleneck: practitioners must handle domain vocabulary, strict XML schema constraints, and external validator conformance while also checking whether the requirement itself is correctly expressed. We present Ishigaki-IDS, an open-weight LLM specialized for verifier-aware IDS draft generation. The model combines continued pretraining on BIM/IDS corpora, supervised fine-tuning on information-requirement-to-IDS pairs, and reinforcement learning with verifiable rewards from an external validator. The goal is not to replace expert review, but to move IDS authoring from low-level XML and schema repair toward validator-loadable drafts that practitioners can inspect and correct. On the 166-case expert-created Ishigaki-IDS-Bench, Ishigaki-IDS-8B achieves an IDSAuditPass score of 0.651, a validator-pass metric for generated IDS files, substantially outperforming Claude Opus 4.5, the strongest single-shot LLM baseline we evaluated, at 0.331. It also obtains an Audit-Gated FacetF1 of 0.282, which measures requirement-facet alignment among validator-passing drafts. The same recipe scales: 14B and 32B variants reach IDSAuditPass 0.753 / 0.693 and Audit-Gated FacetF1 0.392 / 0.369. In a workflow check with six BIM practitioners, Ishigaki-assisted authoring reduced aggregate work time by 54.7% under the same validation and alignment endpoint. These results suggest that verifier-aware IDS generation can reduce the practical burden of converting BIM information requirements into reviewable IDS drafts.",
-      "region": "科研",
-      "tag": "科研资讯",
-      "live": true,
-      "research": true
-    },
-    {
-      "title": "Application of Algorithms in Energy-Efficient Design Platforms for Green Building",
-      "url": "https://arxiv.org/abs/2606.01229v1",
-      "date": "2026-05-31",
-      "source": "arXiv · 预印本，同行评审状态未核验",
-      "summary": "预印本 · 原文摘要（未自动翻译）：\nDuring green building design, computer-aided energy assessment is widely used to improve efficiency and achieve overall optimization. This paper presents a platform that combines Building Information Modeling (BIM), sensor operational data, and advanced simulation workflows using robust algorithms. The platform uses a multi-layer service architecture with dynamic energy simulation and evolutionary multi-objective optimization, connected via a high-performance C++ core and adaptive agent models. A mid-rise office building was selected as the case study. Five representative areas were chosen to collect data on building envelope characteristics and occupancy patterns. After preprocessing, missing sensor data accounted for 3.2% of annual records, and all variables were standardized using 15-minute interpolation. After 40 optimization rounds, annual energy consumption per square meter dropped by 29.3% from 315 kWh/m2 to 223 kWh/m2. The lifecycle cost increase for occupants was limited to 3.7%, and discomfort hours were reduced to under 70 hours per year. Analysis of Pareto optimal solutions shows that the envelope U-value ranges from 1.05 to 1.57 W/m2K, and nighttime ventilation rate ranges from 2.1 to 3.6 h-1, both closely linked to energy performance. The results confirm that the integrated algorithm framework offers good scalability, strong performance, and technical feasibility for green building design. This platform provides a reliable decision-support tool for design engineers and sustainability practitioners, enabling accurate, data-driven delivery of energy-efficient buildings.",
-      "region": "科研",
-      "tag": "科研资讯",
-      "live": true,
-      "research": true
-    },
-    {
-      "title": "Ishigaki-IDS-Bench: A Benchmark for Generating Information Delivery Specification from BIM Information Requirements",
-      "url": "https://arxiv.org/abs/2605.22079v3",
-      "date": "2026-05-21",
-      "source": "arXiv · 预印本，同行评审状态未核验",
-      "summary": "预印本 · 原文摘要（未自动翻译）：\nBuilding Information Modeling (BIM) projects increasingly use Information Delivery Specification (IDS) to formalize information requirements in a machine-checkable XML format. Because IDS conditions are grounded in the Industry Foundation Classes (IFC) vocabulary, authoring them requires expertise in IFC concepts, validation tools, and property set conventions. Existing benchmarks for structured generation do not adequately capture the additional burden of vocabulary conformance and external-validator agreement that IDS imposes. We present Ishigaki-IDS-Bench, the first publicly released benchmark for IDS generation from BIM information requirements. The benchmark contains 166 examples spanning 83 practical scenarios authored in Japanese and English by six BIM/IDS experts, each paired with a gold IDS file and metadata covering input format, turn setting, target IFC versions, and construction domain. Evaluation proceeds in two stages: (i) formal validity scored by the buildingSMART IDSAuditTool along Processability, Structure, and Content, and (ii) content fidelity scored by facet-level macro-F1 against the gold IDS. Across 10 LLMs in zero-shot, the highest Facet F1 is 65.6%, achieved by GPT-5.5, while the highest Content pass rate is only 33.1%, achieved by Claude Opus 4.5. Ishigaki-IDS-Bench is released on Hugging Face (DOI 10.57967/hf/8873) under CC BY 4.0, and the evaluation code is released on Zenodo (DOI 10.5281/zenodo.20550510) under Apache-2.0.",
-      "region": "科研",
-      "tag": "科研资讯",
-      "live": true,
-      "research": true
-    },
-    {
-      "title": "从历史 BIM 模型学习构件参数：机器学习决策支持",
-      "original": "Machine learning-based decision support framework for BIM component specification",
-      "date": "2026-05",
-      "source": "İpek Geç、Orkan Zeynel Güzelci · ITcon · 期刊论文",
-      "url": "https://itcon.org/paper/2026/25",
-      "summary": "【研究】从 3 个 Revit 项目提取 5,763 个门实例，利用空间关系和随机森林预测门的规格属性。\n【发现】部分项目内预测表现较好；跨项目受命名差异、类别不均衡和标签不匹配影响。\n【阅读价值】适合构件推荐、历史模型复用和数据标准化研究。\n【局限】只覆盖特定项目及构件，向其他建筑类型或构件迁移仍需验证。",
-      "region": "科研",
-      "tag": "科研资讯",
-      "research": true
-    },
-    {
-      "title": "Learning-Based Hierarchical Scene Graph Matching for Robot Localization Leveraging Prior Maps",
-      "url": "https://arxiv.org/abs/2604.27821v1",
-      "date": "2026-04-30",
-      "source": "arXiv · 预印本，同行评审状态未核验",
-      "summary": "预印本 · 原文摘要（未自动翻译）：\nAccurate localization is a fundamental requirement for autonomous robots operating in indoor environments. Scene graphs encode the spatial structure of an environment as a hierarchy of semantic entities and their relationships, and can be constructed both online from robot sensor data and offline from architectural priors such as Building Information Models (BIM). Matching these two complementary representations enables drift correction in SLAM by grounding robot observations against a known structural prior. However, establishing reliable node-to-node correspondences between them remains an open challenge: existing combinatorial methods are prohibitively expensive at scale, and prior learned approaches address only flat graph matching, ignoring the multi-level semantic structure present in both representations. Here we present a learned, end-to-end differentiable pipeline that augments both graphs with semantically motivated edge types encoding intra- and inter- level relationships, explicitly exploiting this hierarchy to enable simultaneous matching from high-level room concepts down to low-level wall surfaces. Trained exclusively on floor plans, the proposed method outperforms the combinatorial baseline in F1 on real LiDAR environments while running an order of magnitude faster, demonstrating viable zero-shot generalization for BIM-assisted robot localization.",
-      "region": "科研",
-      "tag": "科研资讯",
-      "live": true,
-      "research": true
-    },
-    {
-      "title": "BIMStruct3D: A Fully Automated Hybrid Learning Scan-to-BIM Pipeline with Integrated Topology Refinement",
-      "url": "https://arxiv.org/abs/2604.24311v2",
-      "date": "2026-04-27",
-      "source": "arXiv · 预印本，同行评审状态未核验",
-      "summary": "预印本 · 原文摘要（未自动翻译）：\nAutomatic generation of Building Information Models (BIM) from building scans is a key challenge in architecture and construction. We present a modular pipeline for generating IFC-compliant BIM from 3D point clouds. The hybrid approach combines learning-based semantic segmentation with topology-aware geometric reconstruction to model structural elements accurately. We propose vIoU, adapting voxel-based overlap evaluation to Scan-to-BIM by enabling holistic, instance-matching-free comparison of reconstructed and ground-truth models. We release the German Hospital dataset (DeKH), including high-resolution point clouds, ground truth BIMs, and semantic annotations. Experiments on DeKH and CV4AEC datasets show significant improvements over a RANSAC-based baseline, demonstrating robustness and scalability.",
-      "region": "科研",
-      "tag": "科研资讯",
-      "live": true,
-      "research": true
     }
   ],
-  "updatedAt": "2026-12-02T22:42:34.901299+00:00",
-  "lastAttemptAt": "2026-12-02T22:42:34.901299+00:00",
+  "updatedAt": "2026-12-04T01:59:04.667544+00:00",
+  "lastAttemptAt": "2026-12-04T01:59:04.667544+00:00",
   "sources": [
     {
       "name": "中国新闻",
       "status": "成功",
-      "count": 11,
-      "checkedAt": "2026-12-02T22:42:34.901299+00:00"
+      "count": 8,
+      "checkedAt": "2026-12-04T01:59:04.667544+00:00"
     },
     {
       "name": "国际新闻",
       "status": "成功",
       "count": 5,
-      "checkedAt": "2026-12-02T22:42:34.901299+00:00"
+      "checkedAt": "2026-12-04T01:59:04.667544+00:00"
     },
     {
       "name": "arXiv科研",
       "status": "成功",
       "count": 20,
-      "checkedAt": "2026-12-02T22:42:34.901299+00:00"
+      "checkedAt": "2026-12-04T01:59:04.667544+00:00"
     }
   ]
 }
