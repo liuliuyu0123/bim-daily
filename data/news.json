@@ -12,10 +12,10 @@
       "research": false
     },
     {
-      "title": "看不见的系统，看得见的韧性：机电工程如何塑造亚洲城市的未来 - ARCHINA",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS1cyMXBvOTVQd1JITVRIQVVjakIyMTlQb1dJZkd6dUxxTlFRQVZiOUFiaEFnZlNjQWE1TEdFTDl6R241S0ZsQlhSU01CRTVxOFcxa3NuTS1yVkJBUXRGMUlMTGJGRE5fMWxsN2JxOUp5MmhEMVF5QmtjNDVoYTBYT09tdl9BcWZ2RGE5YXRFWXN1cWZC?oc=5",
+      "title": "在深圳感受创新脉动 - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVJSN19idHAzbTJpVmFDZ3JxaTg0Y3UtenJCcXlWYVk4cXVQbjFJN2F0X3V1bmZ6X3VCdUVNa0F5Y1RjNU5kbFFNOHp6NzZsSks2RzlYRThyYkkzLUVkRko5S1VNR2syTlZKTWVaTWhRU3N3RnJPMkhiN3RMcmVKQzdzZw?oc=5",
       "date": "2026-12-04",
-      "source": "ARCHINA",
+      "source": "人民日报",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
       "tag": "项目应用",
@@ -23,10 +23,10 @@
       "research": false
     },
     {
-      "title": "在深圳感受创新脉动- 产业 - 人民财经网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00RG52LWYtLUxKZ3RIMW5lbXBNUVN4UUdubXdYX2phZkQtR0d0UHdRN1FKTHFBaUdWOXF6YkN5aFVrY3RKUEJYLTVqT1FrWG9DNkxSd2ljOXVtRmJJX25WSllnQTJUMnVX?oc=5",
+      "title": "看不见的系统，看得见的韧性：机电工程如何塑造亚洲城市的未来 - ARCHINA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS1cyMXBvOTVQd1JITVRIQVVjakIyMTlQb1dJZkd6dUxxTlFRQVZiOUFiaEFnZlNjQWE1TEdFTDl6R241S0ZsQlhSU01CRTVxOFcxa3NuTS1yVkJBUXRGMUlMTGJGRE5fMWxsN2JxOUp5MmhEMVF5QmtjNDVoYTBYT09tdl9BcWZ2RGE5YXRFWXN1cWZC?oc=5",
       "date": "2026-12-04",
-      "source": "人民财经网",
+      "source": "ARCHINA",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
       "tag": "项目应用",
@@ -40,6 +40,17 @@
       "source": "Coosa Valley News",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "国际",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "在深圳感受创新脉动- 产业 - 人民财经网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00RG52LWYtLUxKZ3RIMW5lbXBNUVN4UUdubXdYX2phZkQtR0d0UHdRN1FKTHFBaUdWOXF6YkN5aFVrY3RKUEJYLTVqT1FrWG9DNkxSd2ljOXVtRmJJX25WSllnQTJUMnVX?oc=5",
+      "date": "2026-12-04",
+      "source": "人民财经网",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
       "tag": "项目应用",
       "live": true,
       "research": false
@@ -62,6 +73,17 @@
       "source": "매일경제",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "Incheon International Airport Corporation Introduces 'Airport Facility Smart Management System' - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aU011WHU2QVhuVTJRYlg3RkZ3dTM5Y2stRklMUkNSODdFVEpEZ1VqQ1N3ZFVRM3dLM3ZfYzJLd0R2a3kyaHhhNjE4dUtDRTdBWnNzUDMzTW4zS3VpZnVZTWVMWWY?oc=5",
+      "date": "2026-12-03",
+      "source": "아시아경제",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "国际",
       "tag": "项目应用",
       "live": true,
       "research": false
@@ -100,17 +122,6 @@
       "research": false
     },
     {
-      "title": "九部门联合发文实施“人工智能+城市治理”行动 打造“城市治理智能体” 推动AI赋能“好房子”建设 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3WHZBNV80TUxIa0tEQXk0bExjWktKcm9ERUtEYTFmalhCcnFGMjIxZFhNdzdqbDZncWJKOUJ6VHdjcGt2Z0tGeUo4UmVBaTB3LXBmWFVsMFVjTmpWMWtqSw?oc=5",
-      "date": "2026-12-02",
-      "source": "证券之星",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
-    },
-    {
       "title": "从昇腾到鸿蒙：广联达手握工业 “图芯”，踩中华为生态下一轮主线 - 财富号",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nSGxGb2xfSnp5aW9KLXBnQW1PUHZxX3FWTzJESmt3WUhvMnh0ODlKdmVQdXBRZVliOF9GNW56cWlhS1didUdMTUxEcWNBeUtvem1FTHFOc1FXMVUxUEJ2UXB0WC1Ud2U2R1lr?oc=5",
       "date": "2026-12-02",
@@ -122,8 +133,8 @@
       "research": false
     },
     {
-      "title": "Services Export Strategy Targets 3% Annual Growth to Reach JD420.1 Million by 2029 - The Jordan News Agency - وكالة الانباء الاردنية",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2xvOWpaUnRpMkVJZHpXMlY5OGJ0Q2dEMlYyMWpGU2J4MXRmampjU05IaGU5TVlxTzdWb0pMam0tVkt3aFBUcWYzM3huN19VOVdhdzBLYUxMOE1EejhzOGtYSENJX2o2dWRYUndocjNTLWJXMFJsaGR6UlU2MFZZenRnVlotTkVsUVdnSjNUR2NhTkRNX3A3WTFoMldpWFp0dnQ1SjFmWENoQTQ2Wmc?oc=5",
+      "title": "Services Export Strategy Targets 3% Annual Growth to Reach JD420.1 Million by 2029 - وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb3lZRzRmZjBkbGRFQUdjbEFIWDBNc1dqcGFhSW9UOEx2Wl91REp4ZzVWTWk5dXlhckpKZEl0R2p0RXh6SThpU3dOWnAxUVktOHZSaFhwS1VNaGVsYklSTDVHbUM3UnYwWlVBMDZPSWExdVJXOW9tTlJiU1hrZU9obzl6TWNna0c1RENiLXB3eWdSd0ZFUEVQRDFEbjFnOHVwQkRNZjdXcG9lSFhNZTVRQWpHMVVYVzNTMHNhQlpVUmRyNGJzazhz?oc=5",
       "date": "2026-12-02",
       "source": "وكالة الانباء الاردنية",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
@@ -144,8 +155,19 @@
       "research": true
     },
     {
-      "title": "Services Export Strategy Targets 3% Annual Growth to Reach JD420.1 Million by 2029 - وكالة الانباء الاردنية",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb3lZRzRmZjBkbGRFQUdjbEFIWDBNc1dqcGFhSW9UOEx2Wl91REp4ZzVWTWk5dXlhckpKZEl0R2p0RXh6SThpU3dOWnAxUVktOHZSaFhwS1VNaGVsYklSTDVHbUM3UnYwWlVBMDZPSWExdVJXOW9tTlJiU1hrZU9obzl6TWNna0c1RENiLXB3eWdSd0ZFUEVQRDFEbjFnOHVwQkRNZjdXcG9lSFhNZTVRQWpHMVVYVzNTMHNhQlpVUmRyNGJzazhz?oc=5",
+      "title": "九部门联合发文实施“人工智能+城市治理”行动 打造“城市治理智能体” 推动AI赋能“好房子”建设 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3WHZBNV80TUxIa0tEQXk0bExjWktKcm9ERUtEYTFmalhCcnFGMjIxZFhNdzdqbDZncWJKOUJ6VHdjcGt2Z0tGeUo4UmVBaTB3LXBmWFVsMFVjTmpWMWtqSw?oc=5",
+      "date": "2026-12-02",
+      "source": "证券之星",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "Services Export Strategy Targets 3% Annual Growth to Reach JD420.1 Million by 2029 - The Jordan News Agency - وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2xvOWpaUnRpMkVJZHpXMlY5OGJ0Q2dEMlYyMWpGU2J4MXRmampjU05IaGU5TVlxTzdWb0pMam0tVkt3aFBUcWYzM3huN19VOVdhdzBLYUxMOE1EejhzOGtYSENJX2o2dWRYUndocjNTLWJXMFJsaGR6UlU2MFZZenRnVlotTkVsUVdnSjNUR2NhTkRNX3A3WTFoMldpWFp0dnQ1SjFmWENoQTQ2Wmc?oc=5",
       "date": "2026-12-02",
       "source": "وكالة الانباء الاردنية",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
@@ -2723,50 +2745,28 @@
       "region": "科研",
       "tag": "科研资讯",
       "research": true
-    },
-    {
-      "title": "PolarSym: Polar Geometry-aware Attention for CAD Floorplan Parsing",
-      "url": "https://arxiv.org/abs/2608.11793v1",
-      "date": "2026-08-12",
-      "source": "arXiv · 预印本，同行评审状态未核验",
-      "summary": "预印本 · 原文摘要（未自动翻译）：\nCAD plan parsing is a fundamental task in Building Information Modeling (BIM), aiming to automatically extract architectural elements including walls, doors, windows, and furniture from 2D engineering drawings. Existing Transformer-based methods capture global semantic dependencies via self-attention, yet they infer spatial relationships merely from semantic features without explicitly characterizing the intrinsic geometric symmetry of building layouts. Such methods tend to produce mismatched correspondences in long-range matching and complex symmetric spatial layouts. To tackle this limitation, we propose PolarSym, a polar-coordinate geometry-aware attention framework for CAD plan parsing. The framework decouples geometric relationships of buildings into two complementary components, direction and distance, which are modeled independently. Structural consistency is strengthened by directional constraints, while long-range symmetric correspondences are built with distance constraints. A dynamic gating mechanism is adopted to synergistically fuse the two geometric information branches while maintaining the vanilla Transformer architecture. This design boosts geometric modeling capacity with negligible extra computation. Experiments on a public CAD plan parsing dataset show that PolarSym surpasses the reproduced SymPoint V2 baseline by 1.73% PQ, 1.54% RQ and 4.31% mIoU under identical training settings. PolarSym also converges faster and yields more stable optimization. Ablation experiments verify the complementary effects of direction and distance modeling. Our results reveal that PolarSym improves the geometric awareness of Transformers at low computational cost, offering an effective geometric modeling paradigm for CAD plan parsing.",
-      "region": "科研",
-      "tag": "科研资讯",
-      "live": true,
-      "research": true
-    },
-    {
-      "title": "ARCHER: Agentic Rule and Compliance Harness for Executable Regulations",
-      "url": "https://arxiv.org/abs/2607.25566v2",
-      "date": "2026-07-28",
-      "source": "arXiv · 预印本，同行评审状态未核验",
-      "summary": "预印本 · 原文摘要（未自动翻译）：\nVerifying building compliance requires validating thousands of rules against large Building Information Modeling (BIM) designs, which is laborious, capital-intensive, and unscalable. Existing Automated Compliance Checkers (ACCs) are often difficult to generalize across different scenarios, as they are typically developed for highly specific rule sets and use cases. In addition, many ACCs are proprietary, meaning the underlying verification code is not released to end users, so users cannot verify whether their regulatory intent can be accurately captured. We introduce ARCHER (Agentic Rule and Compliance Harness for Executable Regulations), a test-driven, deterministically orchestrated multi-agent program-synthesis harness that generates auditable verification code from regulatory Codes of Practice, enabling transparent, adaptable, and scalable compliance checking. To characterize what makes agentic synthesis work, we evaluate a taxonomy of six harnesses of increasing agentic sophistication across four backbone models, spanning realistic data-governance tiers (from frontier third-party APIs to a fully on-premise open-weights model) on a novel dataset derived from real-world compliance scenarios. ARCHER's deterministic multi-agent orchestration achieves the highest accuracy for every backbone, improving mean union accuracy by 82% over a naive single-pass prompting baseline. Our cost-accuracy analysis further shows that using the ARCHER harness, a self-hosted open-weights model can reach 97.8% of frontier-API accuracy at a quarter of the cost, making data-sovereign compliance checking practical.",
-      "region": "科研",
-      "tag": "科研资讯",
-      "live": true,
-      "research": true
     }
   ],
-  "updatedAt": "2026-12-06T08:50:57.966469+00:00",
-  "lastAttemptAt": "2026-12-06T08:50:57.966469+00:00",
+  "updatedAt": "2026-12-07T09:49:12.248931+00:00",
+  "lastAttemptAt": "2026-12-07T09:49:12.248931+00:00",
   "sources": [
     {
       "name": "中国新闻",
       "status": "成功",
-      "count": 8,
-      "checkedAt": "2026-12-06T08:50:57.966469+00:00"
+      "count": 7,
+      "checkedAt": "2026-12-07T09:49:12.248931+00:00"
     },
     {
       "name": "国际新闻",
       "status": "成功",
       "count": 4,
-      "checkedAt": "2026-12-06T08:50:57.966469+00:00"
+      "checkedAt": "2026-12-07T09:49:12.248931+00:00"
     },
     {
       "name": "arXiv科研",
       "status": "成功",
       "count": 20,
-      "checkedAt": "2026-12-06T08:50:57.966469+00:00"
+      "checkedAt": "2026-12-07T09:49:12.248931+00:00"
     }
   ]
 }
