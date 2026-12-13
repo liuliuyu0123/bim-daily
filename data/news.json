@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "title": "南方财经全媒体集团 - 南方财经",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VWTJTNFlwbEtBcG16SURoeUNuSEVtNmF4M2pMY1dERVoyTzJnaVpERzB5d2J5R1dRYTlNVFVLdUU4RVc4SjFha0ZQOXRiLWo3MlR0Q1NiOVF5ZUJNdFl2U2QwQ0JYZGc?oc=5",
+      "date": "2026-12-12",
+      "source": "南方财经",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
       "title": "陈清勇先生当选为嘉莱省建筑承包商协会主席。 - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGpKV25wRmp2R3AzdWJWZ1lLYk40TlFyem1lcmFBNTlhRU12V3YyRm4zeXl1ODJyTXFsYmhqZW9QQUdKUlhfbUEtZm1uOWNZS0h2TXQtd3JEV2RHY1dlOE90ZjJuNnlhbE1scXVzN3VVNmVrd1FOcGktUUVuT2FtRGJCejUySjQtUUF3NDNyMUp3MktxajJuUFhwWFlEY1dOUkU5RU5tbENFWFZ0cy1iMEJCWHA?oc=5",
       "date": "2026-12-12",
@@ -133,17 +144,6 @@
       "research": false
     },
     {
-      "title": "我们建议加快制定分区规划，并发布岘港市十年城市发展规划。 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFZMXzAxdU96Q05XTEJvQ0VDMVpSQmZ0YXpBYlpia0YtZDNxZ052VWZQVHNXQ2pPdFFRNWtpQmMzeEtNRU9tYWxWdXQzVE5aazNHT1BUX3BqNTRBb1drbkNiZWhCX0JGempfY2JrQVBJcU5DNk83aThFV2VLcFhLVGtjRjNCdUt5aGRPTFZWak9BTjB1NU9keUQ0WVdRdldCb2RsZEMwczVELXQwWFJNak1kc3pla0IzekJxR1g4WTNvd0lGMkE?oc=5",
-      "date": "2026-12-08",
-      "source": "Vietnam.vn",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
-    },
-    {
       "title": "Award of Merit, Residential/Hospitality, and Safety: Kaye - Engineering News-Record",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFh1aDNUZ2dlRFc2UzlQTTlDRmk3d05DZjU1WjNCNFh3bVVjdnBrMjZKa2stN2ZiRmxPbFhWMTRiV0tGeGdYMDM4U0RtREVfX01VenNWY2FCRmhYVm5JVjFrUERzUEx3ajJoNWxLV3lWNXJpRWxGcVJRRTVkeE1RZHFJQ3liOEM1WXFYREExZ2tiWjQ?oc=5",
       "date": "2026-12-08",
@@ -173,6 +173,17 @@
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "国际",
       "tag": "政策标准",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "我们建议加快制定分区规划，并发布岘港市十年城市发展规划。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFZMXzAxdU96Q05XTEJvQ0VDMVpSQmZ0YXpBYlpia0YtZDNxZ052VWZQVHNXQ2pPdFFRNWtpQmMzeEtNRU9tYWxWdXQzVE5aazNHT1BUX3BqNTRBb1drbkNiZWhCX0JGempfY2JrQVBJcU5DNk83aThFV2VLcFhLVGtjRjNCdUt5aGRPTFZWak9BTjB1NU9keUQ0WVdRdldCb2RsZEMwczVELXQwWFJNak1kc3pla0IzekJxR1g4WTNvd0lGMkE?oc=5",
+      "date": "2026-12-08",
+      "source": "Vietnam.vn",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
       "live": true,
       "research": false
     },
@@ -2738,39 +2749,28 @@
       "tag": "项目应用",
       "live": true,
       "research": false
-    },
-    {
-      "title": "UPLB seminar to tackle urban heat through technology - Daily Tribune",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTW1VN3FTN1htQXRzdkJvNnB1OVAzX1NHUVRQcVJqZGc4UFR3WmdQVG9DWnZLN04tZHFxMjQydnVpaTVPN0lwelBhaC05VDNOZHpHX2J2UWtzVGVEX1U0YlNDZmluUWhPRS15R3lISnhad09LUjlBWmpZNFJvd0hDLU1JVGhMeVo1cFBMZC1TRQ?oc=5",
-      "date": "2026-10-23",
-      "source": "Daily Tribune",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "国际",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
     }
   ],
-  "updatedAt": "2026-12-12T15:35:05.274236+00:00",
-  "lastAttemptAt": "2026-12-12T15:35:05.274236+00:00",
+  "updatedAt": "2026-12-13T14:25:52.884123+00:00",
+  "lastAttemptAt": "2026-12-13T14:25:52.884123+00:00",
   "sources": [
     {
       "name": "中国新闻",
       "status": "成功",
       "count": 9,
-      "checkedAt": "2026-12-12T15:35:05.274236+00:00"
+      "checkedAt": "2026-12-13T14:25:52.884123+00:00"
     },
     {
       "name": "国际新闻",
       "status": "成功",
       "count": 5,
-      "checkedAt": "2026-12-12T15:35:05.274236+00:00"
+      "checkedAt": "2026-12-13T14:25:52.884123+00:00"
     },
     {
       "name": "arXiv科研",
       "status": "成功",
       "count": 20,
-      "checkedAt": "2026-12-12T15:35:05.274236+00:00"
+      "checkedAt": "2026-12-13T14:25:52.884123+00:00"
     }
   ]
 }
