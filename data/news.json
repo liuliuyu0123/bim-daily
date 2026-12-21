@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "title": "面向预制BIM构件的物理一致性虚拟扫描与自动多级语义标注点云生成框架 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11dU1nT1FxbXJtR1JGZmF3S2l0MjRyem5GN0dNb0pVd2NGRzZpWW54bDA4aTBiVWt4YlZDRDhIQmo2YkgzczB1RTVPTzNZZ0VSaklOWG9KY3h1ZFkzU0R0aGlrYW5tdHNLZy05eHBB?oc=5",
+      "date": "2026-12-20",
+      "source": "生物通",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
       "title": "Over 170 Specialists Complete Technical Training on Bridge Construction Design - Construction & Property News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakhFVkV3WDRxMUZLY0EzXzR0M0dOcGt3Wnk5RDkwaWVURHdDam81OHNKcjlWRm9ORTRPZU41YWY2SmFFdkpfZDR1UE0wZnlNRFBhdTFmU0RJU3RnRXRWdzctd1ZNZi1yS0hoNlNHeU5ORWFmV3V6WjJLcGlNUEc4RG1UeHdoWmJHMVpiRlNtSDBra0pvbnNWWlp1Nm1qMV9lbzhNR2VkMDlfLXMxWWZKQnZRaw?oc=5",
       "date": "2026-12-20",
@@ -23,15 +34,26 @@
       "research": false
     },
     {
-      "title": "上海市住建委推动建筑数字化人才培养 BIM技术员列入急需紧缺 - 观点网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tb1ZteHZ2QjFMb2pKNGxnNGFRVWNOZmpfLVRDeGdaYUVVRDJwVEpXZmk1RHU4TE42eWg2WjRqbTNWbVgzSjNIbU1Hdw?oc=5",
-      "date": "2026-12-17",
-      "source": "观点网",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
-      "tag": "项目应用",
+      "title": "PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments",
+      "url": "https://arxiv.org/abs/2612.30678v1",
+      "date": "2026-12-18",
+      "source": "arXiv · 预印本，同行评审状态未核验",
+      "summary": "预印本 · 原文摘要（未自动翻译）：\nSemantic and instance segmentation of 3D point clouds is fundamental to applications such as autonomous driving, robotics, and Building Information Modeling (BIM). Indoor point clouds in particular remain challenging due to their high density of small objects. Benefiting from deep learning in these scenarios requires alleviating the cost of point cloud acquisition and labeling at a large scale. We present PICS (Procedural Indoor Point Cloud Synthesis), a dataset entirely generated and labeled without any human input, focusing on challenging indoor residential environments. PICS achieves a high-level of diversity thanks to procedural generation, allowing us to generate a virtually infinite number of 3D scenes without human action. We then produce realistic 3D point clouds using physics-based simulation based on virtual TLS sensors, to reproduce the high-density clouds, artifacts and occlusions found in real scans. PICS covers more than 65 billion points over 100,000m$^2$, labeled across 80 semantic classes, thus making it the largest indoor synthetic point clouds dataset for instance and semantic segmentation. We show that PICS can serve as a pretraining dataset for semantic segmentation of 3D indoor point clouds benchmarks, such as S3DIS, INLUT3D and 3DSES. Our experiments demonstrate that pretraining on PICS achieves on par or better performance compared to models pretrained on real datasets (e.g., ScanNet), improving mIoU by +3.6% on average across INLUT3D and 3DSES. Additionally, we show that PICS surpasses training from scratch by +14.3% on average, cutting down on training times. We release PICS, both the labeled point clouds and the original 3D scenes, at https://merizetm.github.io/PICS/.",
+      "region": "科研",
+      "tag": "科研资讯",
       "live": true,
-      "research": false
+      "research": true
+    },
+    {
+      "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
+      "url": "https://arxiv.org/abs/2612.29801v1",
+      "date": "2026-12-18",
+      "source": "arXiv · 预印本，同行评审状态未核验",
+      "summary": "预印本 · 原文摘要（未自动翻译）：\nBuilding information modeling (BIM) system users refer to building objects through viewports, whereas artificial intelligence (AI) agents operate on BIM data structures. This egocentric-referential and allocentric-context mismatch remains unresolved in interactive element selection, a fundamental step in agent-augmented BIM authoring. We propose the ReferBIM framework, a neuro-symbolic framework for view-conditioned element selection combining (1) large language model (LLM)-based semantic parsing, (2) view-conditioned scene graph (VCSG)-based symbolic candidate formation, (3) vision-language model (VLM)-based visual assessment, and (4) grammatical-number-aware selection and abstention. We also introduce ifc-bench-VG, a 1,000-referring expression visual-grounding benchmark covering 15 BIM models. Evaluated with the Qwen3-VL series, the ReferBIM framework achieves 83.0% exact selection accuracy after calibration and outperforms native VLM grounding by 17.0-23.8 percentage points without calibration. It reduces latency by 74.8% and abstains on 94 of 96 zero-target references. This demonstrates that neuro-symbolic composition can bridge human referential intent and BIM-linked identities with a local 4B VLM.",
+      "region": "科研",
+      "tag": "科研资讯",
+      "live": true,
+      "research": true
     },
     {
       "title": "上海市住建委推动建筑数字化人才培养 BIM技术员列入急需紧缺 - 凤凰网",
@@ -67,17 +89,6 @@
       "research": false
     },
     {
-      "title": "在首都基础设施建设中发挥着关键作用。 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkp4cVBiazdXX3hBYnhBLWZ5aEhBWFF3dmxkeHdIWE9zdHVJZWZSZjBSZVlNbWhaN2N1Vnc0YnltN20yczg0aUswRzJiUTVaeW1wM1VzM1pHNEZZUUJVWV9VMlpaWDdydndIY2I0OGIyaWlqVlUzamxQZkZCU24wUWU3R1dzNFcwZ3lWZ1FRUQ?oc=5",
-      "date": "2026-12-17",
-      "source": "Vietnam.vn",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
-    },
-    {
       "title": "STRABAG wins EUR 170 mln contract to build Mediaș bypass in Romania - Romania Insider",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnRFR1JaWmMtUlZJbUlUWk50T2xSdFdWZ3h0Y1JQZWJlSkdfak13YW53bDU2ekdzN0UyTGt3ZzZnM3JlSEc0NnlyaXNGb2tCOU9uX1NweTh5RkJKQkRkejFDSnhsRHFIZlRfWTRtZ2lkMV8wb2QxYW12NzNEbWxRV1p3d0ZsR1o1YWVTakpscHU?oc=5",
       "date": "2026-12-17",
@@ -106,6 +117,28 @@
       "source": "AD HOC NEWS",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "国际",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "上海市住建委推动建筑数字化人才培养 BIM技术员列入急需紧缺 - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tb1ZteHZ2QjFMb2pKNGxnNGFRVWNOZmpfLVRDeGdaYUVVRDJwVEpXZmk1RHU4TE42eWg2WjRqbTNWbVgzSjNIbU1Hdw?oc=5",
+      "date": "2026-12-17",
+      "source": "观点网",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
+      "title": "在首都基础设施建设中发挥着关键作用。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkp4cVBiazdXX3hBYnhBLWZ5aEhBWFF3dmxkeHdIWE9zdHVJZWZSZjBSZVlNbWhaN2N1Vnc0YnltN20yczg0aUswRzJiUTVaeW1wM1VzM1pHNEZZUUJVWV9VMlpaWDdydndIY2I0OGIyaWlqVlUzamxQZkZCU24wUWU3R1dzNFcwZ3lWZ1FRUQ?oc=5",
+      "date": "2026-12-17",
+      "source": "Vietnam.vn",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
       "tag": "项目应用",
       "live": true,
       "research": false
@@ -254,6 +287,17 @@
       "research": false
     },
     {
+      "title": "河内建筑大学促进与庆北国立大学的合作。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHhRRDgtRjVSRW1OaFZXWnhhWHlLWFZyMnR4N2xXZkhQN19uYi1xWWQ4U0FOT290NU1wY2dMakg5ajdBd3ZUc3J2UHFxVkUzbWVjWkhpclVYVnVXZ2RoLWtIeTNsR1ZiRzRKdmw3RWM0cEMweEVucWhEZG5WbFdkNDJ0ZmluUUdMMllpMUZud3NhQUJyRi1nSWZaWkJUYV90dzRn?oc=5",
+      "date": "2026-12-15",
+      "source": "Vietnam.vn",
+      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
+      "region": "中国",
+      "tag": "项目应用",
+      "live": true,
+      "research": false
+    },
+    {
       "title": "Shared Coordinates—Because After All These Years I Still Don’t Get It! - Autodesk",
       "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNSDNFeFllYnczaXpTSWdFekhjSWEtUVcwN1lLcmdaT3lwM3pMNkxFTFRVd3RqaXd5dVhXSEtLOURDMGRaRWFJTTczNkFXNGhMZEJWOWVWMlYwWFZtWUpoYVdLaHJlejlvUEplcjJSeUhvS2J6S25EUXgzby0xYU9zU3I4Z19pTTFTbEsydExxNzVhQTgyd1Eycm9QQ2VOSEN3clZBcUZOX1hfUURkQi14cFdjVGl6OEUwcDVQRmEyRjBPUHpNem00RGtNeHdXVzMxQkphbWY5ZlpwVW5wTmlMZjdTajUzNUJzUlJRRGk0OXdfeF9CV3duSGNvem1XLWMtTHgzaml4Z2xJc3hRLWtjcVRCRVc1QURkNmVBRzM2V3BEYkRMNWRqRV9pc0ZaVEZ3dE9xbTljQV9VY2FIdzVTdFhjT0ZmekVIWDF6M2ppTXZ4YUxLZFF1MlN3TTlyN2xXXzRVME9UejBxSnVGNW5BdWxGYU9xOW8yZW8tNFZ3VjdKQVBqeDE5SlNSdm5MNEkyOWFUQy1UeHJuRzhvdlFz?oc=5",
       "date": "2026-12-15",
@@ -271,17 +315,6 @@
       "source": "openPR.com",
       "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
       "region": "国际",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
-    },
-    {
-      "title": "河内建筑大学促进与庆北国立大学的合作。 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHhRRDgtRjVSRW1OaFZXWnhhWHlLWFZyMnR4N2xXZkhQN19uYi1xWWQ4U0FOT290NU1wY2dMakg5ajdBd3ZUc3J2UHFxVkUzbWVjWkhpclVYVnVXZ2RoLWtIeTNsR1ZiRzRKdmw3RWM0cEMweEVucWhEZG5WbFdkNDJ0ZmluUUdMMllpMUZud3NhQUJyRi1nSWZaWkJUYV90dzRn?oc=5",
-      "date": "2026-12-15",
-      "source": "Vietnam.vn",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
       "tag": "项目应用",
       "live": true,
       "research": false
@@ -2716,61 +2749,28 @@
       "tag": "政策标准",
       "live": true,
       "research": false
-    },
-    {
-      "title": "重庆发布“十五五”建筑业发展规划 加力升级“重庆建造” - 湖南红网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YeUFEM2tiNnRMN19KU2VtaWRXRmVpdVp6QUhVaS10OFJNVHdLWW5wZnI0bjg2c3d5SndZVS1abS1SNVB6N1JTUnlFUDFXbGRhWUp6eXNnZ3ZaV3ZKUDBNOEw2aw?oc=5",
-      "date": "2026-11-02",
-      "source": "湖南红网",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
-    },
-    {
-      "title": "2026年内蒙古自治区建筑信息模型技术员职工职业技能比赛落幕- 科教 - 中工网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmZHpmd0xJWmI5aUR4VjBScUdJdWhEVTFfQmtVUnNKai1md0JhYUFRbjRaSjNGdGtjenB2YWFneUd0Rk5pZHUtLUpZYV9tRURlVHIwM2EwN0ZQcGZ4SEZj?oc=5",
-      "date": "2026-11-01",
-      "source": "中工网",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
-    },
-    {
-      "title": "一个年轻人执着的五年：非科班导演信雨萌和他的《牛来》 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XaU9zZks1V0JxMlpWV1lhOUhmbFBKZHJ5LXhzRzJRMGRvYnVPODh5b2tLUDB6ZUs4T3lsLUoyLUk4MGtERVZOYkhmX1pJeGxfLWlj?oc=5",
-      "date": "2026-11-01",
-      "source": "搜狐网",
-      "summary": "新闻索引 · 点击原文阅读完整报道，当前未生成自动中文摘要。",
-      "region": "中国",
-      "tag": "项目应用",
-      "live": true,
-      "research": false
     }
   ],
-  "updatedAt": "2026-12-20T06:16:45.944463+00:00",
-  "lastAttemptAt": "2026-12-20T06:16:45.944463+00:00",
+  "updatedAt": "2026-12-21T07:14:54.306631+00:00",
+  "lastAttemptAt": "2026-12-21T07:14:54.306631+00:00",
   "sources": [
     {
       "name": "中国新闻",
       "status": "成功",
       "count": 9,
-      "checkedAt": "2026-12-20T06:16:45.944463+00:00"
+      "checkedAt": "2026-12-21T07:14:54.306631+00:00"
     },
     {
       "name": "国际新闻",
       "status": "成功",
       "count": 6,
-      "checkedAt": "2026-12-20T06:16:45.944463+00:00"
+      "checkedAt": "2026-12-21T07:14:54.306631+00:00"
     },
     {
       "name": "arXiv科研",
       "status": "成功",
       "count": 20,
-      "checkedAt": "2026-12-20T06:16:45.944463+00:00"
+      "checkedAt": "2026-12-21T07:14:54.306631+00:00"
     }
   ]
 }
